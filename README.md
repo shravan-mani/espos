@@ -55,6 +55,10 @@ through `build_flags` in [`platformio.ini`](platformio.ini) — no editing of `U
 > Other CYD variants (e.g. the single-USB `2432S028R`, or ST7789 panels) may need different
 > display driver / color-order / inversion flags in `platformio.ini`.
 
+## Flash from your browser
+
+The quickest way to try espos: open **[shravan-mani.github.io/espos](https://shravan-mani.github.io/espos/)** in Chrome or Edge on a desktop, plug in the CYD, and click **Flash espos**. No tools to install.
+
 ## Building and flashing
 
 1. Install [VS Code](https://code.visualstudio.com/) and the [PlatformIO extension](https://platformio.org/install/ide?install=vscode) (or the `pio` CLI).
