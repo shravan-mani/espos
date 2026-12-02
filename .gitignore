@@ -1,0 +1,22 @@
+# PlatformIO build output
+.pio/
+
+# VS Code (keep extensions.json so PlatformIO is recommended)
+.vscode/*
+!.vscode/extensions.json
+
+# Local AI-assistant settings
+.claude/settings.local.json
+
+# Font tool scratch
+tools/fonts/_tool/
+
+# Flash dumps / firmware images (a full flash dump contains NVS data such as WiFi credentials)
+*.bin
+*.elf
+*.map
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,13 @@
+Meeting notes - Thu
+
+Attendees: me, R, priya, the new contractor
+
+- Ship date pushed to the 28th. Nobody happy, nobody surprised.
+- R owns the migration script. Needs the staging DB snapshot by Mon.
+- Contractor onboarded; access to the repo + CI granted.
+- Open question: do we keep the old export format for one more release?
+  -> decide by Friday standup
+
+Action items:
+- me: write the rollback doc
+- priya: cut the release branch

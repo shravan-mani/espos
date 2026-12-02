@@ -1,0 +1,7 @@
+Ideas
+
+- pocket weather clock that only shows sunrise/sunset
+- a "read later" queue that deletes anything older than 30 days
+- label maker firmware for the CYD board
+- tiny wiki that lives on a single SD card
+- espos: swipe-left on a note to archive it

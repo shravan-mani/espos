@@ -1,0 +1,4 @@
+espos scratch note
+
+Anything at the card root shows up in the File manager (FILES) but not
+in Notes - Notes only scans /notes.

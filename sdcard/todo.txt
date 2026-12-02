@@ -1,0 +1,8 @@
+TODO
+
+[ ] flash the step 6 build once SD mount is in
+[ ] wire the M5Stack CardKB (I2C, addr 0x5F)
+[ ] pick a real accent color - the red is a placeholder
+[x] calibrate the touchscreen
+[x] 2D grid nav on the launcher
+[ ] figure out backlight PWM on GPIO21
